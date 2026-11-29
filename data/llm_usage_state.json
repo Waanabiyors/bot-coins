@@ -4,11 +4,11 @@
   "last_grounding_bucket_utc": "2026-11-29T12:00Z",
   "models": {
     "gemini-3.5-flash": {
-      "requests_today": 10,
-      "success_today": 8,
-      "errors_today": 2,
-      "last_used_utc": "2026-11-29T13:02:27.396208+00:00",
-      "last_status": "ok",
+      "requests_today": 14,
+      "success_today": 11,
+      "errors_today": 3,
+      "last_used_utc": "2026-11-29T15:02:29.141113+00:00",
+      "last_status": "exception",
       "last_mode": "deep_primary",
       "last_response_status": 200,
       "last_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)",
