@@ -4,12 +4,23 @@
   "last_grounding_bucket_utc": "",
   "models": {
     "gemini-3.5-flash": {
+      "requests_today": 8,
+      "success_today": 4,
+      "errors_today": 4,
+      "last_used_utc": "2026-11-30T11:02:27.837254+00:00",
+      "last_status": "http_error",
+      "last_mode": "deep_primary",
+      "last_response_status": 503,
+      "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "cooldown_until_utc": "2026-11-30T11:17:27.837268+00:00"
+    },
+    "gemini-2.5-flash": {
       "requests_today": 4,
       "success_today": 4,
       "errors_today": 0,
-      "last_used_utc": "2026-11-30T09:01:51.838020+00:00",
+      "last_used_utc": "2026-11-30T11:02:38.762148+00:00",
       "last_status": "ok",
-      "last_mode": "deep_primary",
+      "last_mode": "fallback",
       "last_response_status": 200,
       "last_error": "",
       "cooldown_until_utc": ""
