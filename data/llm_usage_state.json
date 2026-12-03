@@ -1,24 +1,24 @@
 {
   "quota_date_pacific": "2026-12-02",
-  "grounded_runs_today": 4,
-  "last_grounding_bucket_utc": "2026-12-03T00:00Z",
+  "grounded_runs_today": 6,
+  "last_grounding_bucket_utc": "2026-12-03T04:00Z",
   "models": {
     "gemini-3.5-flash": {
-      "requests_today": 38,
+      "requests_today": 41,
       "success_today": 3,
-      "errors_today": 35,
-      "last_used_utc": "2026-12-03T03:01:15.279678+00:00",
+      "errors_today": 38,
+      "last_used_utc": "2026-12-03T05:01:13.503542+00:00",
       "last_status": "http_error",
       "last_mode": "deep_primary",
       "last_response_status": 429,
       "last_error": "{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See",
-      "cooldown_until_utc": "2026-12-03T03:16:15.279690+00:00"
+      "cooldown_until_utc": "2026-12-03T05:16:13.503551+00:00"
     },
     "gemini-2.5-flash": {
-      "requests_today": 35,
-      "success_today": 29,
-      "errors_today": 6,
-      "last_used_utc": "2026-12-03T03:01:22.054652+00:00",
+      "requests_today": 40,
+      "success_today": 33,
+      "errors_today": 7,
+      "last_used_utc": "2026-12-03T05:01:20.685736+00:00",
       "last_status": "ok",
       "last_mode": "grounding",
       "last_response_status": 200,
@@ -26,10 +26,10 @@
       "cooldown_until_utc": ""
     },
     "gemini-2.5-flash-lite": {
-      "requests_today": 2,
-      "success_today": 2,
+      "requests_today": 3,
+      "success_today": 3,
       "errors_today": 0,
-      "last_used_utc": "2026-12-03T03:01:20.709011+00:00",
+      "last_used_utc": "2026-12-03T05:01:19.352226+00:00",
       "last_status": "ok",
       "last_mode": "grounding_researcher",
       "last_response_status": 200,
