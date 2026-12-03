@@ -4,23 +4,23 @@
   "last_grounding_bucket_utc": "2026-12-03T04:00Z",
   "models": {
     "gemini-3.5-flash": {
-      "requests_today": 41,
+      "requests_today": 45,
       "success_today": 3,
-      "errors_today": 38,
-      "last_used_utc": "2026-12-03T05:01:13.503542+00:00",
+      "errors_today": 42,
+      "last_used_utc": "2026-12-03T07:01:49.472326+00:00",
       "last_status": "http_error",
       "last_mode": "deep_primary",
-      "last_response_status": 429,
-      "last_error": "{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See",
-      "cooldown_until_utc": "2026-12-03T05:16:13.503551+00:00"
+      "last_response_status": 503,
+      "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "cooldown_until_utc": "2026-12-03T07:16:49.472337+00:00"
     },
     "gemini-2.5-flash": {
-      "requests_today": 40,
-      "success_today": 33,
+      "requests_today": 44,
+      "success_today": 37,
       "errors_today": 7,
-      "last_used_utc": "2026-12-03T05:01:20.685736+00:00",
+      "last_used_utc": "2026-12-03T07:01:50.976704+00:00",
       "last_status": "ok",
-      "last_mode": "grounding",
+      "last_mode": "fallback",
       "last_response_status": 200,
       "last_error": "{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
       "cooldown_until_utc": ""
