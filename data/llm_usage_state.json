@@ -4,10 +4,10 @@
   "last_grounding_bucket_utc": "2026-12-06T08:00Z",
   "models": {
     "gemini-2.5-flash": {
-      "requests_today": 20,
-      "success_today": 17,
+      "requests_today": 23,
+      "success_today": 20,
       "errors_today": 3,
-      "last_used_utc": "2026-12-07T05:01:22.890813+00:00",
+      "last_used_utc": "2026-12-07T07:01:34.888039+00:00",
       "last_status": "ok",
       "last_mode": "fallback",
       "last_response_status": 200,
@@ -26,15 +26,15 @@
       "cooldown_until_utc": ""
     },
     "gemini-3.5-flash": {
-      "requests_today": 40,
-      "success_today": 19,
-      "errors_today": 21,
-      "last_used_utc": "2026-12-07T05:01:21.474750+00:00",
+      "requests_today": 44,
+      "success_today": 20,
+      "errors_today": 24,
+      "last_used_utc": "2026-12-07T07:01:33.305211+00:00",
       "last_status": "http_error",
       "last_mode": "deep_primary",
       "last_response_status": 429,
       "last_error": "{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See",
-      "cooldown_until_utc": "2026-12-07T05:16:21.474762+00:00"
+      "cooldown_until_utc": "2026-12-07T07:16:33.305221+00:00"
     }
   }
 }
