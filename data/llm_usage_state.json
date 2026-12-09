@@ -26,15 +26,15 @@
       "cooldown_until_utc": ""
     },
     "gemini-3.5-flash": {
-      "requests_today": 13,
-      "success_today": 5,
+      "requests_today": 17,
+      "success_today": 9,
       "errors_today": 8,
-      "last_used_utc": "2026-12-09T15:03:10.243045+00:00",
-      "last_status": "http_error",
+      "last_used_utc": "2026-12-09T17:02:27.252499+00:00",
+      "last_status": "ok",
       "last_mode": "deep_primary",
-      "last_response_status": 503,
+      "last_response_status": 200,
       "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "cooldown_until_utc": "2026-12-09T15:18:10.243057+00:00"
+      "cooldown_until_utc": ""
     }
   }
 }
