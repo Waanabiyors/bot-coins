@@ -1,29 +1,40 @@
 {
   "quota_date_pacific": "2026-12-10",
-  "grounded_runs_today": 0,
-  "last_grounding_bucket_utc": "",
+  "grounded_runs_today": 2,
+  "last_grounding_bucket_utc": "2026-12-10T12:00Z",
   "models": {
     "gemini-3.5-flash": {
-      "requests_today": 12,
+      "requests_today": 16,
       "success_today": 4,
-      "errors_today": 8,
-      "last_used_utc": "2026-12-10T13:01:22.946262+00:00",
+      "errors_today": 12,
+      "last_used_utc": "2026-12-10T15:01:59.678104+00:00",
       "last_status": "http_error",
       "last_mode": "deep_primary",
       "last_response_status": 503,
       "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "cooldown_until_utc": "2026-12-10T13:16:22.946275+00:00"
+      "cooldown_until_utc": "2026-12-10T15:16:59.678113+00:00"
     },
     "gemini-2.5-flash": {
-      "requests_today": 8,
-      "success_today": 6,
-      "errors_today": 2,
-      "last_used_utc": "2026-12-10T13:01:24.822890+00:00",
-      "last_status": "http_error",
+      "requests_today": 13,
+      "success_today": 7,
+      "errors_today": 6,
+      "last_used_utc": "2026-12-10T15:02:04.000481+00:00",
+      "last_status": "ok",
       "last_mode": "fallback",
-      "last_response_status": 503,
+      "last_response_status": 200,
       "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "cooldown_until_utc": "2026-12-10T13:16:24.822904+00:00"
+      "cooldown_until_utc": ""
+    },
+    "gemini-2.5-flash-lite": {
+      "requests_today": 1,
+      "success_today": 1,
+      "errors_today": 0,
+      "last_used_utc": "2026-12-10T15:01:04.839070+00:00",
+      "last_status": "ok",
+      "last_mode": "grounding_researcher",
+      "last_response_status": 200,
+      "last_error": "",
+      "cooldown_until_utc": ""
     }
   }
 }
