@@ -4,10 +4,10 @@
   "last_grounding_bucket_utc": "",
   "models": {
     "gemini-3.5-flash": {
-      "requests_today": 20,
-      "success_today": 13,
+      "requests_today": 24,
+      "success_today": 17,
       "errors_today": 7,
-      "last_used_utc": "2026-12-11T17:03:16.469043+00:00",
+      "last_used_utc": "2026-12-11T19:02:33.855558+00:00",
       "last_status": "ok",
       "last_mode": "deep_primary",
       "last_response_status": 200,
