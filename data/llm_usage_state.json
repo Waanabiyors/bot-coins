@@ -1,37 +1,15 @@
 {
-  "quota_date_pacific": "2026-12-10",
-  "grounded_runs_today": 6,
-  "last_grounding_bucket_utc": "2026-12-10T16:00Z",
+  "quota_date_pacific": "2026-12-11",
+  "grounded_runs_today": 0,
+  "last_grounding_bucket_utc": "",
   "models": {
     "gemini-3.5-flash": {
-      "requests_today": 46,
-      "success_today": 17,
-      "errors_today": 29,
-      "last_used_utc": "2026-12-11T07:03:25.594039+00:00",
-      "last_status": "exception",
-      "last_mode": "deep_primary",
-      "last_response_status": 429,
-      "last_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)",
-      "cooldown_until_utc": "2026-12-11T07:17:33.912527+00:00"
-    },
-    "gemini-2.5-flash": {
-      "requests_today": 33,
-      "success_today": 22,
-      "errors_today": 11,
-      "last_used_utc": "2026-12-11T07:02:35.391707+00:00",
-      "last_status": "ok",
-      "last_mode": "fallback",
-      "last_response_status": 200,
-      "last_error": "{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n ",
-      "cooldown_until_utc": ""
-    },
-    "gemini-2.5-flash-lite": {
-      "requests_today": 3,
-      "success_today": 3,
+      "requests_today": 4,
+      "success_today": 4,
       "errors_today": 0,
-      "last_used_utc": "2026-12-10T19:01:09.138284+00:00",
+      "last_used_utc": "2026-12-11T09:01:31.715431+00:00",
       "last_status": "ok",
-      "last_mode": "grounding_researcher",
+      "last_mode": "deep_primary",
       "last_response_status": 200,
       "last_error": "",
       "cooldown_until_utc": ""
