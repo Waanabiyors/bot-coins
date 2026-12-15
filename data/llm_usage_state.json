@@ -4,21 +4,21 @@
   "last_grounding_bucket_utc": "2026-12-14T20:00Z",
   "models": {
     "gemini-3.5-flash": {
-      "requests_today": 32,
-      "success_today": 8,
-      "errors_today": 24,
-      "last_used_utc": "2026-12-15T01:02:02.966239+00:00",
+      "requests_today": 36,
+      "success_today": 11,
+      "errors_today": 25,
+      "last_used_utc": "2026-12-15T03:01:50.066048+00:00",
       "last_status": "http_error",
       "last_mode": "deep_primary",
       "last_response_status": 429,
       "last_error": "{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on F",
-      "cooldown_until_utc": "2026-12-15T01:17:02.966250+00:00"
+      "cooldown_until_utc": "2026-12-15T03:16:50.066060+00:00"
     },
     "gemini-2.5-flash": {
-      "requests_today": 27,
-      "success_today": 14,
+      "requests_today": 28,
+      "success_today": 15,
       "errors_today": 13,
-      "last_used_utc": "2026-12-15T01:02:08.059856+00:00",
+      "last_used_utc": "2026-12-15T03:01:55.969947+00:00",
       "last_status": "ok",
       "last_mode": "fallback",
       "last_response_status": 200,
