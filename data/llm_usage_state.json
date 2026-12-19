@@ -1,24 +1,24 @@
 {
   "quota_date_pacific": "2026-12-19",
-  "grounded_runs_today": 2,
+  "grounded_runs_today": 4,
   "last_grounding_bucket_utc": "2026-12-19T08:00Z",
   "models": {
     "gemini-2.5-flash": {
-      "requests_today": 4,
-      "success_today": 2,
-      "errors_today": 2,
-      "last_used_utc": "2026-12-19T09:02:09.805414+00:00",
-      "last_status": "ok",
+      "requests_today": 8,
+      "success_today": 4,
+      "errors_today": 4,
+      "last_used_utc": "2026-12-19T11:01:46.683916+00:00",
+      "last_status": "http_error",
       "last_mode": "fallback",
-      "last_response_status": 200,
+      "last_response_status": 503,
       "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "cooldown_until_utc": ""
+      "cooldown_until_utc": "2026-12-19T11:16:46.683929+00:00"
     },
     "gemini-2.5-flash-lite": {
-      "requests_today": 1,
-      "success_today": 1,
+      "requests_today": 2,
+      "success_today": 2,
       "errors_today": 0,
-      "last_used_utc": "2026-12-19T09:01:04.162977+00:00",
+      "last_used_utc": "2026-12-19T11:01:09.469036+00:00",
       "last_status": "ok",
       "last_mode": "grounding_researcher",
       "last_response_status": 200,
@@ -26,15 +26,15 @@
       "cooldown_until_utc": ""
     },
     "gemini-3.5-flash": {
-      "requests_today": 3,
-      "success_today": 1,
-      "errors_today": 2,
-      "last_used_utc": "2026-12-19T09:02:39.097742+00:00",
-      "last_status": "ok",
+      "requests_today": 6,
+      "success_today": 2,
+      "errors_today": 4,
+      "last_used_utc": "2026-12-19T11:01:45.654018+00:00",
+      "last_status": "http_error",
       "last_mode": "deep_primary",
-      "last_response_status": 200,
+      "last_response_status": 503,
       "last_error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "cooldown_until_utc": ""
+      "cooldown_until_utc": "2026-12-19T11:16:45.654030+00:00"
     }
   }
 }
