@@ -4,12 +4,12 @@
   "last_grounding_bucket_utc": "2026-12-19T12:00Z",
   "models": {
     "gemini-2.5-flash": {
-      "requests_today": 10,
-      "success_today": 5,
+      "requests_today": 12,
+      "success_today": 7,
       "errors_today": 5,
-      "last_used_utc": "2026-12-19T13:01:07.564454+00:00",
+      "last_used_utc": "2026-12-19T17:02:15.907430+00:00",
       "last_status": "ok",
-      "last_mode": "grounding",
+      "last_mode": "fallback",
       "last_response_status": 200,
       "last_error": "{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini A",
       "cooldown_until_utc": ""
@@ -26,15 +26,15 @@
       "cooldown_until_utc": ""
     },
     "gemini-3.5-flash": {
-      "requests_today": 13,
+      "requests_today": 17,
       "success_today": 4,
-      "errors_today": 9,
-      "last_used_utc": "2026-12-19T15:04:11.900096+00:00",
+      "errors_today": 13,
+      "last_used_utc": "2026-12-19T17:03:02.905641+00:00",
       "last_status": "exception",
       "last_mode": "deep_primary",
-      "last_response_status": 200,
+      "last_response_status": 503,
       "last_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)",
-      "cooldown_until_utc": ""
+      "cooldown_until_utc": "2026-12-19T17:17:14.347943+00:00"
     }
   }
 }
