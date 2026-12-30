@@ -1,24 +1,24 @@
 {
   "quota_date_pacific": "2026-12-30",
-  "grounded_runs_today": 2,
+  "grounded_runs_today": 4,
   "last_grounding_bucket_utc": "2026-12-30T08:00Z",
   "models": {
     "gemini-3.5-flash": {
-      "requests_today": 3,
+      "requests_today": 6,
       "success_today": 2,
-      "errors_today": 1,
-      "last_used_utc": "2026-12-30T09:02:53.197370+00:00",
-      "last_status": "ok",
+      "errors_today": 4,
+      "last_used_utc": "2026-12-30T11:02:49.102636+00:00",
+      "last_status": "exception",
       "last_mode": "deep_primary",
-      "last_response_status": 200,
+      "last_response_status": 503,
       "last_error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)",
-      "cooldown_until_utc": ""
+      "cooldown_until_utc": "2026-12-30T11:17:01.234664+00:00"
     },
     "gemini-2.5-flash": {
-      "requests_today": 2,
-      "success_today": 1,
-      "errors_today": 1,
-      "last_used_utc": "2026-12-30T09:03:05.399807+00:00",
+      "requests_today": 5,
+      "success_today": 2,
+      "errors_today": 3,
+      "last_used_utc": "2026-12-30T11:02:55.071520+00:00",
       "last_status": "ok",
       "last_mode": "grounding",
       "last_response_status": 200,
@@ -26,10 +26,10 @@
       "cooldown_until_utc": ""
     },
     "gemini-2.5-flash-lite": {
-      "requests_today": 1,
-      "success_today": 1,
+      "requests_today": 2,
+      "success_today": 2,
       "errors_today": 0,
-      "last_used_utc": "2026-12-30T09:02:57.316800+00:00",
+      "last_used_utc": "2026-12-30T11:02:53.632537+00:00",
       "last_status": "ok",
       "last_mode": "grounding_researcher",
       "last_response_status": 200,
